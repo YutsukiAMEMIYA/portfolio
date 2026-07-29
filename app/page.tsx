@@ -1,148 +1,334 @@
-"use client";
-
-import Image from "next/image";
-import { motion } from "framer-motion";
-
 export default function Home() {
+
   return (
-    <main className="min-h-screen bg-gradient-to-br from-slate-950 via-blue-900 to-black text-white">
+
+    <main className="bg-black text-white min-h-screen">
 
 
-      {/* Navbar */}
-      <nav className="fixed top-0 left-0 w-full z-50 bg-black/30 backdrop-blur-md border-b border-white/10">
+      {/* NAVBAR */}
 
-        <div className="max-w-6xl mx-auto flex justify-between items-center px-6 py-4">
+      <nav
+      className="
+      fixed
+      top-0
+      w-full
+      z-50
+      bg-black/80
+      backdrop-blur
+      border-b
+      border-white/10
+      "
+      >
 
-          <h1 className="text-2xl font-black">
-            RETOSIA
-          </h1>
+        <div
+        className="
+        flex
+        justify-between
+        items-center
+        px-8
+        md:px-20
+        h-16
+        "
+        >
 
 
-          <div className="flex gap-6 text-gray-200">
+          {/* ICON LOGO */}
 
-            <a href=" " className="hover:text-cyan-400">
-              Home
-            </a >
+          <div>
 
-            <a href="#about" className="hover:text-cyan-400">
-              About
-            </a >
-
-            <a href="#projects" className="hover:text-cyan-400">
-              Projects
-            </a >
-
-            <a href="#contact" className="hover:text-cyan-400">
-              Contact
-            </a >
+            <img
+            src="/logo2.png"
+            alt="RE:TOSiA"
+            className="
+            w-8
+            md:w-10
+            h-8
+            md:h-10
+            object-contain
+            "
+            />
 
           </div>
 
+
+
+
+
+          {/* MENU */}
+
+          <div
+          className="
+          hidden
+          md:flex
+          gap-12
+          text-sm
+          text-gray-400
+          "
+          >
+
+            <a
+            className="
+            hover:text-white
+            transition
+            "
+            >
+              Home
+            </a >
+
+
+            <a
+            className="
+            hover:text-white
+            transition
+            "
+            >
+              About
+            </a >
+
+
+            <a
+            className="
+            hover:text-white
+            transition
+            "
+            >
+              Projects
+            </a >
+
+
+            <a
+            className="
+            hover:text-white
+            transition
+            "
+            >
+              Contact
+            </a >
+
+
+          </div>
+
+
+
         </div>
+
 
       </nav>
 
 
 
-      {/* Hero */}
+
+
+
+
+
+      {/* HERO */}
+
+
 
       <section
-        id="home"
-        className="min-h-screen flex flex-col justify-center items-center text-center px-4 pt-20"
+      className="
+      min-h-screen
+      flex
+      items-center
+      px-8
+      md:px-20
+      pt-20
+      "
       >
 
 
-        <motion.div
-          initial={{opacity:0,y:-50}}
-          animate={{opacity:1,y:0}}
-          transition={{duration:1}}
+        <div
+        className="
+        max-w-6xl
+        "
         >
 
-          <Image
-            src="/avatar.jpg"
-            alt="avatar"
-            width={180}
-            height={180}
-            className="rounded-full border-4 border-white shadow-2xl mx-auto"
+
+
+          {/* MAIN BRAND LOGO */}
+
+
+
+          <img
+          src="/retosia-logo.png"
+          alt="RE:TOSiA"
+          className="
+          w-[260px]
+          md:w-[430px]
+          h-auto
+          mb-20
+          "
           />
 
-        </motion.div>
 
 
 
-        <p className="text-cyan-400 text-xl mt-8">
-          THIS IS
-        </p >
 
 
 
-        <h1 className="text-7xl font-black mt-2 bg-gradient-to-r from-cyan-300 via-white to-blue-300 text-transparent bg-clip-text">
+          <p
+          className="
+          text-red-500
+          tracking-[0.5em]
+          text-xs
+          mb-10
+          "
+          >
 
-          RETOSIA
+            CREATIVE TECHNOLOGY STUDIO
 
-        </h1>
-
-
-
-        <h2 className="text-3xl mt-4 text-gray-200">
-
-          Front-End Developer & AI Explorer
-
-        </h2>
-
-
-
-        <p className="mt-5 text-gray-400">
-
-          IT · GAMES · MUSIC
-
-        </p >
+          </p >
 
 
 
-        <div className="flex gap-5 mt-10">
 
-          <button className="bg-cyan-400 text-black px-8 py-3 rounded-xl font-bold hover:scale-110 transition">
 
-            作品
+
+
+          <h2
+          className="
+          text-4xl
+          md:text-7xl
+          font-light
+          leading-tight
+          tracking-tight
+          text-gray-200
+          "
+          >
+
+            Building digital
+            <br/>
+            experiences.
+
+          </h2>
+
+
+
+
+
+
+
+          <p
+          className="
+          mt-10
+          max-w-xl
+          text-gray-500
+          text-lg
+          "
+          >
+
+            Front-End Development,
+            Artificial Intelligence,
+            Interactive Design
+            and Digital Creation.
+
+          </p >
+
+
+
+
+
+
+
+          <button
+          className="
+          mt-12
+          px-10
+          py-4
+          border
+          border-white
+          text-sm
+          tracking-widest
+          hover:bg-white
+          hover:text-black
+          transition
+          "
+          >
+
+            EXPLORE PROJECTS →
 
           </button>
 
 
-          <button className="border border-white px-8 py-3 rounded-xl hover:bg-white hover:text-black transition">
-
-            联系
-
-          </button>
 
 
         </div>
 
 
+
       </section>
 
 
 
 
 
-      {/* About */}
+
+
+
+
+
+      {/* ABOUT */}
+
+
 
       <section
-        id="about"
-        className="py-24 max-w-5xl mx-auto px-6 text-center"
+      className="
+      border-t
+      border-white/10
+      px-8
+      md:px-20
+      py-32
+      "
       >
 
-        <h2 className="text-5xl font-bold mb-8">
-          About Me
+
+        <p
+        className="
+        text-red-500
+        tracking-widest
+        "
+        >
+
+          ABOUT
+
+        </p >
+
+
+
+
+
+        <h2
+        className="
+        mt-8
+        text-5xl
+        md:text-7xl
+        font-bold
+        "
+        >
+
+          Beyond Code.
+          <br/>
+          Creating Future.
+
         </h2>
 
 
-        <p className="text-gray-300 text-lg leading-relaxed">
 
-          I am a Front-End Developer who loves creating
-          beautiful interfaces, exploring AI technology,
-          building interactive experiences and learning
-          new things.
+
+
+        <p
+        className="
+        mt-10
+        max-w-2xl
+        text-gray-400
+        text-lg
+        "
+        >
+
+          RE:TOSiA explores the
+          intersection of technology,
+          creativity and AI.
 
         </p >
 
@@ -153,74 +339,104 @@ export default function Home() {
 
 
 
-      {/* Projects */}
+
+
+
+
+
+      {/* PROJECTS */}
+
+
 
       <section
-        id="projects"
-        className="py-24 px-6 max-w-6xl mx-auto"
+      className="
+      border-t
+      border-white/10
+      px-8
+      md:px-20
+      py-32
+      "
       >
 
-        <h2 className="text-5xl font-bold text-center mb-12">
 
-          Projects
+        <p
+        className="
+        text-red-500
+        tracking-widest
+        "
+        >
 
-        </h2>
+          PROJECTS
+
+        </p >
 
 
 
-        <div className="grid md:grid-cols-3 gap-8">
 
 
-          {[
-            {
-              title:"AI Chat App",
-              tech:"Next.js · AI · Tailwind"
-            },
-            {
-              title:"Game Website",
-              tech:"React · Animation"
-            },
-            {
-              title:"Portfolio",
-              tech:"Next.js · Framer Motion"
-            }
+        <div
+        className="
+        mt-12
+        grid
+        md:grid-cols-3
+        gap-8
+        "
+        >
 
-          ].map((project)=>(
-            
-            <motion.div
 
-              key={project.title}
+        {
+          [
+            "AI SYSTEM",
+            "WEB EXPERIENCE",
+            "DIGITAL WORLD"
+          ]
+          .map((project)=>(
 
-              whileHover={{scale:1.05}}
 
-              className="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-8"
-
+            <div
+            key={project}
+            className="
+            h-72
+            border
+            border-white/10
+            p-8
+            hover:border-white
+            transition
+            "
             >
 
-              <h3 className="text-2xl font-bold mb-4">
 
-                {project.title}
+              <h3
+              className="
+              text-3xl
+              font-bold
+              "
+              >
+
+                {project}
 
               </h3>
 
 
-              <p className="text-gray-300">
 
-                {project.tech}
+              <p
+              className="
+              mt-8
+              text-gray-500
+              "
+              >
+
+                Explore →
 
               </p >
 
 
-              <button className="mt-6 text-cyan-400">
 
-                View Project →
-
-              </button>
+            </div>
 
 
-            </motion.div>
-
-          ))}
+          ))
+        }
 
 
         </div>
@@ -232,94 +448,80 @@ export default function Home() {
 
 
 
-      {/* Skills */}
-
-      <section className="py-24 text-center">
-
-
-        <h2 className="text-5xl font-bold mb-10">
-
-          Skills
-
-        </h2>
-
-
-
-        <div className="flex flex-wrap justify-center gap-4">
-
-
-          {
-            [
-              "HTML",
-              "CSS",
-              "JavaScript",
-              "React",
-              "Next.js",
-              "Tailwind",
-              "AI"
-            ].map(skill=>(
-
-              <span
-
-              key={skill}
-
-              className="px-6 py-3 rounded-full border border-cyan-400/50 bg-blue-900/30 hover:bg-cyan-400 hover:text-black transition"
-
-              >
-
-                {skill}
-
-              </span>
-
-
-            ))
-          }
-
-
-        </div>
-
-
-      </section>
 
 
 
 
+      {/* CONTACT */}
 
-      {/* Contact */}
 
-      <section
-        id="contact"
-        className="py-24 text-center"
+
+      <footer
+      className="
+      border-t
+      border-white/10
+      px-8
+      md:px-20
+      py-24
+      "
       >
 
-        <h2 className="text-5xl font-bold mb-8">
 
-          Contact
+
+        <h2
+        className="
+        text-5xl
+        md:text-7xl
+        font-bold
+        "
+        >
+
+          Let's create
+          <br/>
+          something new.
 
         </h2>
 
 
-        <p className="text-gray-300">
 
-          Email:  YUTSUKI002@gmail.com
+
+
+        <p
+        className="
+        mt-10
+        text-gray-500
+        "
+        >
+
+          contact@retosia.com
 
         </p >
 
 
-      </section>
 
 
 
 
+        <p
+        className="
+        mt-20
+        text-gray-700
+        text-sm
+        "
+        >
 
-      <footer className="py-8 text-center border-t border-white/10 text-gray-400">
+          © 2026 RE:TOSiA
 
-        © 2026 RETOSIA. All Rights Reserved.
+        </p >
+
+
+
 
       </footer>
 
 
 
     </main>
+
   );
 }
